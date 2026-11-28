@@ -1,30 +1,14 @@
 {
-  "updated_iso": "2026-11-28T17:50:30.116891+00:00",
-  "count": 3,
+  "updated_iso": "2026-11-28T23:00:25.813091+00:00",
+  "count": 1,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-reveal-bad-news-davante-171430730-html",
-      "title": "Rams reveal bad news on Davante Adams return from hamstring injury",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-reveal-bad-news-davante-171430730.html",
+      "id": "https-sports-yahoo-com-nfl-articles-rams-add-davis-allen-bill-220414526-html",
+      "title": "Rams Add Davis Allen and Bill Murray to IR Amid Multiple Roster Moves",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-add-davis-allen-bill-220414526.html",
       "source": "Yahoo Sports",
-      "ts": 1795857180.0,
-      "published_iso": "2026-11-28T09:13:00+00:00"
-    },
-    {
-      "id": "https-nfl-com-news-packers-rams-on-wednesday-night-what-we-learned-from-los-angeles-26-13-win-over-green-bay",
-      "title": "Packers-Rams on Wednesday night: What We Learned from Los Angeles' 26-13 win over Green Bay",
-      "link": "https://nfl.com/news/packers-rams-on-wednesday-night-what-we-learned-from-los-angeles-26-13-win-over-green-bay",
-      "source": "NFL.com",
-      "ts": 1795638600.0,
-      "published_iso": "2026-11-25T20:30:00+00:00"
-    },
-    {
-      "id": "https-therams-com-news-los-angeles-rams-vs-green-bay-packers-how-to-watch-listen-to-and-live-stream-week-12-2026",
-      "title": "Los Angeles Rams vs. Green Bay Packers: How to watch, listen to and live stream Week 12",
-      "link": "https://therams.com/news/los-angeles-rams-vs-green-bay-packers-how-to-watch-listen-to-and-live-stream-week-12-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1795564800.0,
-      "published_iso": "2026-11-25T00:00:00+00:00"
+      "ts": 1795874640.0,
+      "published_iso": "2026-11-28T14:04:00+00:00"
     }
   ]
 }
