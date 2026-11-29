@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-11-29T12:43:08.790649+00:00",
-  "count": 5,
+  "updated_iso": "2026-11-29T21:00:02.664409+00:00",
+  "count": 4,
   "items": [
     {
       "id": "https-cbssports-com-fantasy-football-news-rams-jack-stoll-signs-with-los-angeles",
@@ -17,14 +17,6 @@
       "source": "Yahoo Sports",
       "ts": 1795876080.0,
       "published_iso": "2026-11-28T14:28:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-lose-starter-044411435-html",
-      "title": "Los Angeles Rams Lose Starter to Devastating Injury After Packers Win",
-      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-lose-starter-044411435.html",
-      "source": "Yahoo Sports",
-      "ts": 1795812240.0,
-      "published_iso": "2026-11-27T20:44:00+00:00"
     },
     {
       "id": "https-nfl-com-news-packers-rams-on-wednesday-night-what-we-learned-from-los-angeles-26-13-win-over-green-bay",
