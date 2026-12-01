@@ -1,22 +1,22 @@
 {
-  "updated_iso": "2026-11-30T11:58:55.412517+00:00",
-  "count": 8,
+  "updated_iso": "2026-12-01T00:57:24.614625+00:00",
+  "count": 4,
   "items": [
     {
-      "id": "https-si-com-betting-chiefs-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-      "title": "Chiefs vs. Rams Prediction, Odds, Spread, Injuries, Trends for NFL Week 13",
-      "link": "https://si.com/betting/chiefs-vs-rams-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026",
-      "source": "Sports Illustrated",
-      "ts": 1796010300.0,
-      "published_iso": "2026-11-30T03:45:00+00:00"
+      "id": "https-ocregister-com-2026-11-30-rams-cb-trent-mcduffie-a-valuable-resource-ahead-of-rematch-with-chiefs",
+      "title": "Rams CB Trent McDuffie a valuable resource ahead of rematch with Chiefs",
+      "link": "https://ocregister.com/2026/11/30/rams-cb-trent-mcduffie-a-valuable-resource-ahead-of-rematch-with-chiefs/",
+      "source": "OC Register",
+      "ts": 1796055180.0,
+      "published_iso": "2026-11-30T16:13:00+00:00"
     },
     {
-      "id": "https-therams-com-news-first-look-rams-back-in-primetime-hosting-chiefs-on-thursday-night-football-in-week-13-2026",
-      "title": "First Look: Rams back in primetime hosting Chiefs on Thursday Night Football in Week 13",
-      "link": "https://therams.com/news/first-look-rams-back-in-primetime-hosting-chiefs-on-thursday-night-football-in-week-13-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1795920780.0,
-      "published_iso": "2026-11-29T02:53:00+00:00"
+      "id": "https-sports-yahoo-com-nfl-articles-kansas-city-chiefs-andy-reid-164412853-html",
+      "title": "Kansas City Chiefs' Andy Reid, Patrick Mahomes say what needs to be said about Los Angeles Rams CB Trent McDuffie ahead of Week 13",
+      "link": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-andy-reid-164412853.html",
+      "source": "Yahoo Sports",
+      "ts": 1796028240.0,
+      "published_iso": "2026-11-30T08:44:00+00:00"
     },
     {
       "id": "https-cbssports-com-fantasy-football-news-rams-jack-stoll-signs-with-los-angeles",
@@ -27,44 +27,12 @@
       "published_iso": "2026-11-28T16:49:00+00:00"
     },
     {
-      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-announce-big-222853483-html",
-      "title": "Los Angeles Rams Announce ‘Big News’ for Matthew Stafford",
-      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-announce-big-222853483.html",
-      "source": "Yahoo Sports",
-      "ts": 1795876080.0,
-      "published_iso": "2026-11-28T14:28:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-lose-starter-044411435-html",
-      "title": "Los Angeles Rams Lose Starter to Devastating Injury After Packers Win",
-      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-lose-starter-044411435.html",
-      "source": "Yahoo Sports",
-      "ts": 1795812240.0,
-      "published_iso": "2026-11-27T20:44:00+00:00"
-    },
-    {
       "id": "https-nfl-com-news-packers-rams-on-wednesday-night-what-we-learned-from-los-angeles-26-13-win-over-green-bay",
       "title": "Packers-Rams on Wednesday night: What We Learned from Los Angeles' 26-13 win over Green Bay",
       "link": "https://nfl.com/news/packers-rams-on-wednesday-night-what-we-learned-from-los-angeles-26-13-win-over-green-bay",
       "source": "NFL.com",
       "ts": 1795638600.0,
       "published_iso": "2026-11-25T20:30:00+00:00"
-    },
-    {
-      "id": "https-therams-com-news-los-angeles-rams-vs-green-bay-packers-how-to-watch-listen-to-and-live-stream-week-12-2026",
-      "title": "Los Angeles Rams vs. Green Bay Packers: How to watch, listen to and live stream Week 12",
-      "link": "https://therams.com/news/los-angeles-rams-vs-green-bay-packers-how-to-watch-listen-to-and-live-stream-week-12-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1795564800.0,
-      "published_iso": "2026-11-25T00:00:00+00:00"
-    },
-    {
-      "id": "https-nfl-com-news-rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
-      "title": "Rams-49ers on 'Thursday Night Football': What We Learned from Los Angeles' 12-6 win",
-      "link": "https://nfl.com/news/rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
-      "source": "NFL.com",
-      "ts": 1734033840.0,
-      "published_iso": "2024-12-12T20:04:00+00:00"
     }
   ]
 }
