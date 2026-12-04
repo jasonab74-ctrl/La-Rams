@@ -1,54 +1,30 @@
 {
-  "updated_iso": "2026-12-03T16:42:10.960312+00:00",
-  "count": 6,
+  "updated_iso": "2026-12-04T09:02:42.192677+00:00",
+  "count": 3,
   "items": [
     {
-      "id": "https-espn-com-espn-betting-story-id-50443951-nfl-week-13-odds-chiefs-rams-betting-preview-props",
-      "title": "Chiefs-Rams betting preview: Give edge to defenses in Walker's return?",
-      "link": "https://espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props",
-      "source": "ESPN",
-      "ts": 1796285400.0,
-      "published_iso": "2026-12-03T08:10:00+00:00"
+      "id": "https-yahoo-com-entertainment-celebrity-articles-taylor-swift-dances-matthew-stafford-071150458-html",
+      "title": "Taylor Swift Dances With Matthew Stafford’s Daughters at Chiefs-Rams Game",
+      "link": "https://yahoo.com/entertainment/celebrity/articles/taylor-swift-dances-matthew-stafford-071150458.html",
+      "source": "Yahoo",
+      "ts": 1796339460.0,
+      "published_iso": "2026-12-03T23:11:00+00:00"
     },
     {
-      "id": "https-nfl-com-videos-what-are-you-looking-for-in-tonight-s-chiefs-rams-matchup-gmfb",
-      "title": "What are you looking for in tonight's Chiefs-Rams matchup? | 'GMFB'",
-      "link": "https://nfl.com/videos/what-are-you-looking-for-in-tonight-s-chiefs-rams-matchup-gmfb",
-      "source": "NFL.com",
-      "ts": 1796285160.0,
-      "published_iso": "2026-12-03T08:06:00+00:00"
-    },
-    {
-      "id": "https-nfl-com-videos-lindsey-thiry-provides-chiefs-rams-intel-to-gmfb",
-      "title": "Lindsey Thiry provides Chiefs-Rams intel to 'GMFB'",
-      "link": "https://nfl.com/videos/lindsey-thiry-provides-chiefs-rams-intel-to-gmfb",
-      "source": "NFL.com",
-      "ts": 1796285040.0,
-      "published_iso": "2026-12-03T08:04:00+00:00"
-    },
-    {
-      "id": "https-cbssports-com-nfl-news-rams-vs-chiefs-prediction-how-to-watch-tnf",
-      "title": "Rams vs. Chiefs prediction: Can Los Angeles' defense shut down Patrick Mahomes and Kansas City?",
-      "link": "https://cbssports.com/nfl/news/rams-vs-chiefs-prediction-how-to-watch-tnf/",
-      "source": "CBS Sports",
-      "ts": 1796282760.0,
-      "published_iso": "2026-12-03T07:26:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-patrick-mahomes-returns-los-angeles-124334625-html",
-      "title": "Patrick Mahomes returns to Los Angeles eight years after one of NFL's wildest games",
-      "link": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-returns-los-angeles-124334625.html",
+      "id": "https-sports-yahoo-com-nfl-articles-10-instant-observations-chiefs-key-041507931-html",
+      "title": "10 Instant Observations From Chiefs' Key Road Win Over Rams on Thursday Night Football",
+      "link": "https://sports.yahoo.com/nfl/articles/10-instant-observations-chiefs-key-041507931.html",
       "source": "Yahoo Sports",
-      "ts": 1796272980.0,
-      "published_iso": "2026-12-03T04:43:00+00:00"
+      "ts": 1796328900.0,
+      "published_iso": "2026-12-03T20:15:00+00:00"
     },
     {
-      "id": "https-si-com-betting-chiefs-vs-rams-odds-move-again-ahead-of-week-13-insights-from-oddsmakers-on-why-k-c-is-rated-ahead-",
-      "title": "Chiefs vs. Rams Odds Move Again Ahead of Week 13: Insights From Oddsmakers on Why K.C. Is Rated Ahead of L.A.",
-      "link": "https://si.com/betting/chiefs-vs-rams-odds-move-again-ahead-of-week-13-insights-from-oddsmakers-on-why-k-c-is-rated-ahead-of-la",
-      "source": "Sports Illustrated",
-      "ts": 1796272560.0,
-      "published_iso": "2026-12-03T04:36:00+00:00"
+      "id": "https-sports-yahoo-com-nfl-articles-kansas-city-chiefs-inactive-players-000003910-html",
+      "title": "Kansas City Chiefs' inactive players list for Week 13 vs. Los Angeles Rams looks slightly different compared to past weeks",
+      "link": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-inactive-players-000003910.html",
+      "source": "Yahoo Sports",
+      "ts": 1796313600.0,
+      "published_iso": "2026-12-03T16:00:00+00:00"
     }
   ]
 }
