@@ -1,30 +1,22 @@
 {
-  "updated_iso": "2026-12-04T09:02:42.192677+00:00",
-  "count": 3,
+  "updated_iso": "2026-12-04T18:10:46.140886+00:00",
+  "count": 2,
   "items": [
     {
-      "id": "https-yahoo-com-entertainment-celebrity-articles-taylor-swift-dances-matthew-stafford-071150458-html",
-      "title": "Taylor Swift Dances With Matthew Stafford’s Daughters at Chiefs-Rams Game",
-      "link": "https://yahoo.com/entertainment/celebrity/articles/taylor-swift-dances-matthew-stafford-071150458.html",
-      "source": "Yahoo",
-      "ts": 1796339460.0,
-      "published_iso": "2026-12-03T23:11:00+00:00"
+      "id": "https-sports-yahoo-com-nfl-articles-kansas-city-chiefs-hc-andy-054144574-html",
+      "title": "Kansas City Chiefs HC Andy Reid provides latest injury updates after Week 13 win over Los Angeles Rams",
+      "link": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-hc-andy-054144574.html",
+      "source": "Yahoo Sports",
+      "ts": 1796334060.0,
+      "published_iso": "2026-12-03T21:41:00+00:00"
     },
     {
-      "id": "https-sports-yahoo-com-nfl-articles-10-instant-observations-chiefs-key-041507931-html",
-      "title": "10 Instant Observations From Chiefs' Key Road Win Over Rams on Thursday Night Football",
-      "link": "https://sports.yahoo.com/nfl/articles/10-instant-observations-chiefs-key-041507931.html",
-      "source": "Yahoo Sports",
-      "ts": 1796328900.0,
-      "published_iso": "2026-12-03T20:15:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-kansas-city-chiefs-inactive-players-000003910-html",
-      "title": "Kansas City Chiefs' inactive players list for Week 13 vs. Los Angeles Rams looks slightly different compared to past weeks",
-      "link": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-inactive-players-000003910.html",
-      "source": "Yahoo Sports",
-      "ts": 1796313600.0,
-      "published_iso": "2026-12-03T16:00:00+00:00"
+      "id": "https-si-com-nfl-chiefs-onsi-chiefs-biggest-winners-and-losers-from-thursday-night-victory-over-rams",
+      "title": "Chiefs’ Biggest Winners and Losers From Thursday Night Victory Over Rams",
+      "link": "https://si.com/nfl/chiefs/onsi/chiefs-biggest-winners-and-losers-from-thursday-night-victory-over-rams",
+      "source": "Sports Illustrated",
+      "ts": 1796331900.0,
+      "published_iso": "2026-12-03T21:05:00+00:00"
     }
   ]
 }
