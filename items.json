@@ -1,38 +1,14 @@
 {
-  "updated_iso": "2026-12-05T09:17:43.143953+00:00",
-  "count": 4,
+  "updated_iso": "2026-12-05T18:14:20.148761+00:00",
+  "count": 1,
   "items": [
     {
-      "id": "https-apnews-com-article-stafford-nacua-adams-mahomes-6b2d9db3382a6bc94583a3263eeaece0",
-      "title": "Chiefs’ win over the Rams tightens the NFC playoff race for the 7th playoff spot",
-      "link": "https://apnews.com/article/stafford-nacua-adams-mahomes-6b2d9db3382a6bc94583a3263eeaece0",
-      "source": "AP News",
-      "ts": 1796353200.0,
-      "published_iso": "2026-12-04T03:00:00+00:00"
-    },
-    {
-      "id": "https-apnews-com-article-rams-chiefs-score-18af0112b61463f8fd7ecb4023a2318b",
-      "title": "Kenneth Walker’s 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
-      "link": "https://apnews.com/article/rams-chiefs-score-18af0112b61463f8fd7ecb4023a2318b",
-      "source": "AP News",
-      "ts": 1796328840.0,
-      "published_iso": "2026-12-03T20:14:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-watch-kansas-city-chiefs-vs-000900000-html",
-      "title": "How to Watch Kansas City Chiefs vs. Los Angeles Rams for Free",
-      "link": "https://sports.yahoo.com/nfl/articles/watch-kansas-city-chiefs-vs-000900000.html",
+      "id": "https-sports-yahoo-com-nfl-articles-kansas-city-chiefs-hc-andy-143334427-html",
+      "title": "Kansas City Chiefs HC Andy Reid had no choice but to praise two new starters after doing what they did vs. the Los Angeles Rams",
+      "link": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-hc-andy-143334427.html",
       "source": "Yahoo Sports",
-      "ts": 1796314140.0,
-      "published_iso": "2026-12-03T16:09:00+00:00"
-    },
-    {
-      "id": "https-nfl-com-videos-matthew-stafford-s-34th-td-pass-of-2025-boosts-rams-lead-to-30-10-in-arizona",
-      "title": "Matthew Stafford's 34th TD pass of 2025 boosts Rams' lead to 30-10 in Arizona",
-      "link": "https://nfl.com/videos/matthew-stafford-s-34th-td-pass-of-2025-boosts-rams-lead-to-30-10-in-arizona",
-      "source": "NFL.com",
-      "ts": 1765121520.0,
-      "published_iso": "2025-12-07T15:32:00+00:00"
+      "ts": 1796365920.0,
+      "published_iso": "2026-12-04T06:32:00+00:00"
     }
   ]
 }
