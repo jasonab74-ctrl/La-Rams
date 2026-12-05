@@ -1,7 +1,23 @@
 {
-  "updated_iso": "2026-12-04T18:10:46.140886+00:00",
-  "count": 2,
+  "updated_iso": "2026-12-05T01:05:53.223640+00:00",
+  "count": 5,
   "items": [
+    {
+      "id": "https-apnews-com-article-myles-garrett-rams-abdf5b9755d587c9901fba8668c62489",
+      "title": "Myles Garrett is week to week with hamstring injury, Rams say. Matthew Stafford’s shoulder is fine",
+      "link": "https://apnews.com/article/myles-garrett-rams-abdf5b9755d587c9901fba8668c62489",
+      "source": "AP News",
+      "ts": 1796402340.0,
+      "published_iso": "2026-12-04T16:39:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-kansas-city-chiefs-hc-andy-143334427-html",
+      "title": "Kansas City Chiefs HC Andy Reid had no choice but to praise two new starters after doing what they did vs. the Los Angeles Rams",
+      "link": "https://sports.yahoo.com/nfl/articles/kansas-city-chiefs-hc-andy-143334427.html",
+      "source": "Yahoo Sports",
+      "ts": 1796365920.0,
+      "published_iso": "2026-12-04T06:32:00+00:00"
+    },
     {
       "id": "https-sports-yahoo-com-nfl-articles-kansas-city-chiefs-hc-andy-054144574-html",
       "title": "Kansas City Chiefs HC Andy Reid provides latest injury updates after Week 13 win over Los Angeles Rams",
@@ -11,12 +27,20 @@
       "published_iso": "2026-12-03T21:41:00+00:00"
     },
     {
-      "id": "https-si-com-nfl-chiefs-onsi-chiefs-biggest-winners-and-losers-from-thursday-night-victory-over-rams",
-      "title": "Chiefs’ Biggest Winners and Losers From Thursday Night Victory Over Rams",
-      "link": "https://si.com/nfl/chiefs/onsi/chiefs-biggest-winners-and-losers-from-thursday-night-victory-over-rams",
-      "source": "Sports Illustrated",
-      "ts": 1796331900.0,
-      "published_iso": "2026-12-03T21:05:00+00:00"
+      "id": "https-apnews-com-article-rams-chiefs-score-18af0112b61463f8fd7ecb4023a2318b",
+      "title": "Kenneth Walker’s 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
+      "link": "https://apnews.com/article/rams-chiefs-score-18af0112b61463f8fd7ecb4023a2318b",
+      "source": "AP News",
+      "ts": 1796328840.0,
+      "published_iso": "2026-12-03T20:14:00+00:00"
+    },
+    {
+      "id": "https-therams-com-news-game-recap-rams-fall-to-chiefs-17-10-on-thursday-night-football",
+      "title": "Game Recap: Rams fall to Chiefs 17-10 on Thursday Night Football",
+      "link": "https://therams.com/news/game-recap-rams-fall-to-chiefs-17-10-on-thursday-night-football",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1796301540.0,
+      "published_iso": "2026-12-03T12:39:00+00:00"
     }
   ]
 }
