@@ -1,22 +1,14 @@
 {
-  "updated_iso": "2026-12-06T07:52:54.575996+00:00",
-  "count": 2,
+  "updated_iso": "2026-12-06T16:38:50.646990+00:00",
+  "count": 1,
   "items": [
     {
       "id": "https-sports-yahoo-com-nfl-articles-nfl-delivers-costly-punishment-decision-014440919-html",
       "title": "NFL Delivers Costly Punishment Decision Over Los Angeles Rams Game",
       "link": "https://sports.yahoo.com/nfl/articles/nfl-delivers-costly-punishment-decision-014440919.html",
       "source": "Yahoo Sports",
-      "ts": 1796486460.0,
-      "published_iso": "2026-12-05T16:01:00+00:00"
-    },
-    {
-      "id": "https-therams-com-news-los-angeles-rams-vs-green-bay-packers-how-to-watch-listen-to-and-live-stream-week-12-2026",
-      "title": "Los Angeles Rams vs. Green Bay Packers: How to watch, listen to and live stream Week 12",
-      "link": "https://therams.com/news/los-angeles-rams-vs-green-bay-packers-how-to-watch-listen-to-and-live-stream-week-12-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1795564800.0,
-      "published_iso": "2026-11-25T00:00:00+00:00"
+      "ts": 1796492640.0,
+      "published_iso": "2026-12-05T17:44:00+00:00"
     }
   ]
 }
