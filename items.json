@@ -1,7 +1,15 @@
 {
-  "updated_iso": "2026-12-07T03:59:13.259287+00:00",
+  "updated_iso": "2026-12-07T14:40:33.496792+00:00",
   "count": 2,
   "items": [
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-significant-injury-065750222-html",
+      "title": "Los Angeles Rams Get Significant Injury Update on Davante Adams",
+      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-significant-injury-065750222.html",
+      "source": "Yahoo Sports",
+      "ts": 1796597820.0,
+      "published_iso": "2026-12-06T22:57:00+00:00"
+    },
     {
       "id": "https-sports-yahoo-com-nfl-articles-nfl-delivers-costly-punishment-decision-014440919-html",
       "title": "NFL Delivers Costly Punishment Decision Over Los Angeles Rams Game",
@@ -9,14 +17,6 @@
       "source": "Yahoo Sports",
       "ts": 1796492640.0,
       "published_iso": "2026-12-05T17:44:00+00:00"
-    },
-    {
-      "id": "https-cbssports-com-nfl-news-rams-kicker-blake-grupe-suffers-knee-injury-updates",
-      "title": "Rams special teams woes continue: Kicker Blake Grupe placed on injured reserve after knee injury",
-      "link": "https://cbssports.com/nfl/news/rams-kicker-blake-grupe-suffers-knee-injury-updates/",
-      "source": "CBS Sports",
-      "ts": 1792421940.0,
-      "published_iso": "2026-10-19T14:59:00+00:00"
     }
   ]
 }
