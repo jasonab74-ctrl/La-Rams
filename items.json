@@ -1,7 +1,23 @@
 {
-  "updated_iso": "2026-12-10T03:55:41.034213+00:00",
-  "count": 2,
+  "updated_iso": "2026-12-10T19:00:14.210838+00:00",
+  "count": 3,
   "items": [
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-puka-nacua-career-news-emerge-173349470-html",
+      "title": "Puka Nacua Has Career News Emerge Amid Rams Uncertainty",
+      "link": "https://sports.yahoo.com/nfl/articles/puka-nacua-career-news-emerge-173349470.html",
+      "source": "Yahoo Sports",
+      "ts": 1796895180.0,
+      "published_iso": "2026-12-10T09:33:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-tom-brady-drops-honest-quote-183213855-html",
+      "title": "Tom Brady Drops Honest Quote on Brock Purdy, 49ers Ahead of Rams Game",
+      "link": "https://sports.yahoo.com/nfl/articles/tom-brady-drops-honest-quote-183213855.html",
+      "source": "Yahoo Sports",
+      "ts": 1796887920.0,
+      "published_iso": "2026-12-10T07:32:00+00:00"
+    },
     {
       "id": "https-therams-com-news-los-angeles-rams-at-san-francisco-49ers-how-to-watch-listen-to-and-live-stream-week-14-2026",
       "title": "Los Angeles Rams at San Francisco 49ers: How to watch, listen to and live stream Week 14",
@@ -9,14 +25,6 @@
       "source": "Los Angeles Rams (Official)",
       "ts": 1796778000.0,
       "published_iso": "2026-12-09T01:00:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-ex-los-angeles-rams-quarterback-002705072-html",
-      "title": "Ex-Los Angeles Rams Quarterback Signs With New England Patriots Before Week 14",
-      "link": "https://sports.yahoo.com/nfl/articles/ex-los-angeles-rams-quarterback-002705072.html",
-      "source": "Yahoo Sports",
-      "ts": 1796747220.0,
-      "published_iso": "2026-12-08T16:27:00+00:00"
     }
   ]
 }
