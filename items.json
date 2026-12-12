@@ -1,14 +1,22 @@
 {
-  "updated_iso": "2026-12-12T02:55:53.595723+00:00",
-  "count": 2,
+  "updated_iso": "2026-12-12T17:29:22.877131+00:00",
+  "count": 3,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-49ers-rams-injury-report-deebo-222925777-html",
-      "title": "49ers-Rams Injury Report: Deebo Samuel Isn't the Only Good News",
-      "link": "https://sports.yahoo.com/nfl/articles/49ers-rams-injury-report-deebo-222925777.html",
+      "id": "https-sports-yahoo-com-nfl-articles-49ers-major-injury-ahead-rams-164359690-html",
+      "title": "49ers Get Major Injury Update Ahead of Rams Game",
+      "link": "https://sports.yahoo.com/nfl/articles/49ers-major-injury-ahead-rams-164359690.html",
       "source": "Yahoo Sports",
-      "ts": 1796999340.0,
-      "published_iso": "2026-12-11T14:29:00+00:00"
+      "ts": 1797064980.0,
+      "published_iso": "2026-12-12T08:43:00+00:00"
+    },
+    {
+      "id": "https-therams-com-news-3-keys-to-winning-for-the-rams-at-the-49ers-in-week-14-2026-on-sunday",
+      "title": "3 Keys to Winning for the Rams at the 49ers in Week 14 on Sunday",
+      "link": "https://therams.com/news/3-keys-to-winning-for-the-rams-at-the-49ers-in-week-14-2026-on-sunday",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1797037200.0,
+      "published_iso": "2026-12-12T01:00:00+00:00"
     },
     {
       "id": "https-therams-com-news-los-angeles-rams-at-san-francisco-49ers-how-to-watch-listen-to-and-live-stream-week-14-2026",
