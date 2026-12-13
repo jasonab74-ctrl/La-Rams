@@ -1,14 +1,62 @@
 {
-  "updated_iso": "2026-12-13T06:59:11.512165+00:00",
-  "count": 1,
+  "updated_iso": "2026-12-13T22:34:46.165375+00:00",
+  "count": 7,
   "items": [
     {
-      "id": "https-therams-com-news-los-angeles-rams-at-san-francisco-49ers-how-to-watch-listen-to-and-live-stream-week-14-2026",
-      "title": "Los Angeles Rams at San Francisco 49ers: How to watch, listen to and live stream Week 14",
-      "link": "https://therams.com/news/los-angeles-rams-at-san-francisco-49ers-how-to-watch-listen-to-and-live-stream-week-14-2026",
+      "id": "https-sports-yahoo-com-nfl-live-49ers-rams-score-live-updates-week-14-highlights-stats-193838719-html",
+      "title": "Rams vs. 49ers score, live updates: MVP favorite Brock Purdy, Niners have opportunity to clinch NFC West title with Week 14 win over L.A.",
+      "link": "https://sports.yahoo.com/nfl/live/49ers-rams-score-live-updates-week-14-highlights-stats-193838719.html",
+      "source": "Yahoo Sports",
+      "ts": 1797172080.0,
+      "published_iso": "2026-12-13T14:28:00+00:00"
+    },
+    {
+      "id": "https-cbssports-com-nfl-news-49ers-vs-rams-live-updates-score-highlights-live",
+      "title": "49ers vs. Rams live updates: San Francisco looks to clinch NFC West title",
+      "link": "https://cbssports.com/nfl/news/49ers-vs-rams-live-updates-score-highlights/live/",
+      "source": "CBS Sports",
+      "ts": 1797171960.0,
+      "published_iso": "2026-12-13T14:26:00+00:00"
+    },
+    {
+      "id": "https-nfl-com-videos-stafford-s-25-yard-connection-with-higbee-gets-rams-into-49ers-territory-on-third-drive",
+      "title": "Stafford's 25-yard connection with Higbee gets Rams into 49ers' territory on third drive",
+      "link": "https://nfl.com/videos/stafford-s-25-yard-connection-with-higbee-gets-rams-into-49ers-territory-on-third-drive",
+      "source": "NFL.com",
+      "ts": 1797170880.0,
+      "published_iso": "2026-12-13T14:08:00+00:00"
+    },
+    {
+      "id": "https-foxsports-com-watch-fmc-9jyt5fjuuek2msie",
+      "title": "Brock Purdy finds George Kittle for 13-yard TD to give 49ers lead over Rams | NFL Highlights",
+      "link": "https://foxsports.com/watch/fmc-9jyt5fjuuek2msie",
+      "source": "FOX Sports",
+      "ts": 1797170460.0,
+      "published_iso": "2026-12-13T14:01:00+00:00"
+    },
+    {
+      "id": "https-nfl-com-videos-brandon-mcmanus-27-yard-fg-opens-the-scoring-in-rams-49ers",
+      "title": "Brandon McManus' 27-yard FG opens the scoring in Rams-49ers",
+      "link": "https://nfl.com/videos/brandon-mcmanus-27-yard-fg-opens-the-scoring-in-rams-49ers",
+      "source": "NFL.com",
+      "ts": 1797170340.0,
+      "published_iso": "2026-12-13T13:59:00+00:00"
+    },
+    {
+      "id": "https-therams-com-video-highlights-rams-qb-matthew-stafford-connects-te-tyler-higbee-25-yard-gain-vs-49ers-week-14-levis",
+      "title": "HIGHLIGHTS: Rams QB Matthew Stafford connects with TE Tyler Higbee for a 25-yard gain vs. the 49ers",
+      "link": "https://therams.com/video/highlights-rams-qb-matthew-stafford-connects-te-tyler-higbee-25-yard-gain-vs-49ers-week-14-levis-stadium",
       "source": "Los Angeles Rams (Official)",
-      "ts": 1796778000.0,
-      "published_iso": "2026-12-09T01:00:00+00:00"
+      "ts": 1797170100.0,
+      "published_iso": "2026-12-13T13:55:00+00:00"
+    },
+    {
+      "id": "https-si-com-nfl-rams-onsi-rams-news-matthew-stafford-elbow-davante-adams-latest-ejiro-evero",
+      "title": "Rams Sunday Notebook: Matthew Stafford's Elbow Injury, Davante Adams Latest, McVay Brings Back Ejiro Evero",
+      "link": "https://si.com/nfl/rams/onsi/rams-news-matthew-stafford-elbow-davante-adams-latest-ejiro-evero",
+      "source": "Sports Illustrated",
+      "ts": 1797151320.0,
+      "published_iso": "2026-12-13T08:42:00+00:00"
     }
   ]
 }
