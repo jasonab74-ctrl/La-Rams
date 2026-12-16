@@ -1,7 +1,15 @@
 {
-  "updated_iso": "2026-12-16T03:16:03.450826+00:00",
+  "updated_iso": "2026-12-16T14:39:03.709352+00:00",
   "count": 3,
   "items": [
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-49ers-vs-rams-week-14-130008256-html",
+      "title": "49ers vs. Rams Week 14 PFF Grades: Ji'Ayir Brown and Nick Bosa Lead Defense",
+      "link": "https://sports.yahoo.com/nfl/articles/49ers-vs-rams-week-14-130008256.html",
+      "source": "Yahoo Sports",
+      "ts": 1797397200.0,
+      "published_iso": "2026-12-16T05:00:00+00:00"
+    },
     {
       "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-start-ty-213938839-html",
       "title": "Should the Los Angeles Rams Start Ty Simpson With Matthew Stafford Being Injured?",
@@ -9,14 +17,6 @@
       "source": "Yahoo Sports",
       "ts": 1797342000.0,
       "published_iso": "2026-12-15T13:40:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-5-things-know-los-angeles-120000609-html",
-      "title": "5 things to know about the Los Angeles Rams ahead of Week 15 matchup with Dallas Cowboys",
-      "link": "https://sports.yahoo.com/nfl/articles/5-things-know-los-angeles-120000609.html",
-      "source": "Yahoo Sports",
-      "ts": 1797307200.0,
-      "published_iso": "2026-12-15T04:00:00+00:00"
     },
     {
       "id": "https-apnews-com-article-rams-49ers-score-26b4449fd1bdd978403bee9005fcf781",
