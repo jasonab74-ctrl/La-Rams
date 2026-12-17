@@ -1,7 +1,15 @@
 {
-  "updated_iso": "2026-12-17T08:58:42.104519+00:00",
-  "count": 1,
+  "updated_iso": "2026-12-17T15:35:12.186334+00:00",
+  "count": 2,
   "items": [
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-rams-myles-garrett-back-injury-141025817-html",
+      "title": "Rams’ Myles Garrett back on injury report with knee issue before Cowboys game",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-myles-garrett-back-injury-141025817.html",
+      "source": "Yahoo Sports",
+      "ts": 1797487800.0,
+      "published_iso": "2026-12-17T06:10:00+00:00"
+    },
     {
       "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-start-ty-213938839-html",
       "title": "Should the Los Angeles Rams Start Ty Simpson With Matthew Stafford Being Injured?",
