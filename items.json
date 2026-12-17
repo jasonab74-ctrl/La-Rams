@@ -1,5 +1,30 @@
 {
-  "updated_iso": "2026-12-17T20:04:06.605511+00:00",
-  "count": 0,
-  "items": []
+  "updated_iso": "2026-12-17T23:42:31.724478+00:00",
+  "count": 3,
+  "items": [
+    {
+      "id": "https-theramswire-usatoday-com-story-sports-nfl-rams-2026-12-17-rams-sean-mcvay-sacks-defense-stats-93179095007",
+      "title": "Sean McVay explains why he's not surprised by Rams' lack of sacks",
+      "link": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/17/rams-sean-mcvay-sacks-defense-stats/93179095007/",
+      "source": "Rams Wire",
+      "ts": 1797516000.0,
+      "published_iso": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-start-ty-213938839-html",
+      "title": "Should the Los Angeles Rams Start Ty Simpson With Matthew Stafford Being Injured?",
+      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-start-ty-213938839.html",
+      "source": "Yahoo Sports",
+      "ts": 1797342000.0,
+      "published_iso": "2026-12-15T13:40:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-5-things-know-los-angeles-120000609-html",
+      "title": "5 things to know about the Los Angeles Rams ahead of Week 15 matchup with Dallas Cowboys",
+      "link": "https://sports.yahoo.com/nfl/articles/5-things-know-los-angeles-120000609.html",
+      "source": "Yahoo Sports",
+      "ts": 1797307200.0,
+      "published_iso": "2026-12-15T04:00:00+00:00"
+    }
+  ]
 }
