@@ -1,30 +1,14 @@
 {
-  "updated_iso": "2026-12-17T02:35:26.167935+00:00",
-  "count": 3,
+  "updated_iso": "2026-12-17T08:58:42.104519+00:00",
+  "count": 1,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-injury-report-trent-mcduffie-221044276-html",
-      "title": "Rams Injury Report: Trent McDuffie, Konata Mumpfield Added as Playoff Push Hits Week 15 vs. Cowboys",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-injury-report-trent-mcduffie-221044276.html",
+      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-start-ty-213938839-html",
+      "title": "Should the Los Angeles Rams Start Ty Simpson With Matthew Stafford Being Injured?",
+      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-start-ty-213938839.html",
       "source": "Yahoo Sports",
-      "ts": 1797430260.0,
-      "published_iso": "2026-12-16T14:11:00+00:00"
-    },
-    {
-      "id": "https-therams-com-news-los-angeles-rams-vs-dallas-cowboys-how-to-watch-listen-to-and-live-stream-week-15-2026",
-      "title": "Los Angeles Rams vs. Dallas Cowboys: How to watch, listen to and live stream Week 15",
-      "link": "https://therams.com/news/los-angeles-rams-vs-dallas-cowboys-how-to-watch-listen-to-and-live-stream-week-15-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1797382800.0,
-      "published_iso": "2026-12-16T01:00:00+00:00"
-    },
-    {
-      "id": "https-apnews-com-article-rams-49ers-score-26b4449fd1bdd978403bee9005fcf781",
-      "title": "The 49ers clinch the NFC West with a 27-12 victory over the Rams",
-      "link": "https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781",
-      "source": "AP News",
-      "ts": 1797179160.0,
-      "published_iso": "2026-12-13T16:26:00+00:00"
+      "ts": 1797342000.0,
+      "published_iso": "2026-12-15T13:40:00+00:00"
     }
   ]
 }
