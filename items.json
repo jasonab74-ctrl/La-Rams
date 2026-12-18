@@ -1,38 +1,14 @@
 {
-  "updated_iso": "2026-12-18T02:53:09.862138+00:00",
+  "updated_iso": "2026-12-18T08:56:17.327103+00:00",
   "count": 6,
   "items": [
     {
-      "id": "https-apnews-com-article-rams-aaron-donald-3388df2151a1b6c745128df28b4e5c89",
-      "title": "Aaron Donald says his Rams comeback is ‘not what I expected.’ He’s still fighting for sacks and wins",
-      "link": "https://apnews.com/article/rams-aaron-donald-3388df2151a1b6c745128df28b4e5c89",
-      "source": "AP News",
-      "ts": 1797527160.0,
-      "published_iso": "2026-12-17T17:06:00+00:00"
-    },
-    {
-      "id": "https-apnews-com-article-rams-cowboys-preview-18a9a54fd3190451476448e6f6705d02",
-      "title": "Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment",
-      "link": "https://apnews.com/article/rams-cowboys-preview-18a9a54fd3190451476448e6f6705d02",
-      "source": "AP News",
-      "ts": 1797523440.0,
-      "published_iso": "2026-12-17T16:04:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-general-videos-rams-trade-down-pick-48-014557367-html",
-      "title": "Rams TRADE DOWN From Pick 48?! 2027 NFL Mock Draft Built for Ty Simpson",
-      "link": "https://sports.yahoo.com/general/videos/rams-trade-down-pick-48-014557367.html",
-      "source": "Yahoo Sports",
-      "ts": 1797523200.0,
-      "published_iso": "2026-12-17T16:00:00+00:00"
-    },
-    {
-      "id": "https-si-com-nfl-rams-onsi-matthew-stafford-elbow-injury-bigger-problem-rams-admit",
-      "title": "Matthew Stafford's Elbow Injury Could Be a Bigger Problem Than Rams Admit",
-      "link": "https://si.com/nfl/rams/onsi/matthew-stafford-elbow-injury-bigger-problem-rams-admit",
-      "source": "Sports Illustrated",
-      "ts": 1797513360.0,
-      "published_iso": "2026-12-17T13:16:00+00:00"
+      "id": "https-ocregister-com-2026-12-17-rams-wr-puka-nacua-back-in-meetings-after-surgery-suspension",
+      "title": "Rams WR Puka Nacua back in meetings after surgery, suspension",
+      "link": "https://ocregister.com/2026/12/17/rams-wr-puka-nacua-back-in-meetings-after-surgery-suspension/",
+      "source": "OC Register",
+      "ts": 1797524880.0,
+      "published_iso": "2026-12-17T16:28:00+00:00"
     },
     {
       "id": "https-si-com-nfl-cowboys-onsi-dallas-cowboys-los-angeles-rams-nfl-week-15-betting-odds-preview",
@@ -43,12 +19,36 @@
       "published_iso": "2026-12-16T04:00:00+00:00"
     },
     {
+      "id": "https-therams-com-news-los-angeles-rams-vs-dallas-cowboys-how-to-watch-listen-to-and-live-stream-week-15-2026",
+      "title": "Los Angeles Rams vs. Dallas Cowboys: How to watch, listen to and live stream Week 15",
+      "link": "https://therams.com/news/los-angeles-rams-vs-dallas-cowboys-how-to-watch-listen-to-and-live-stream-week-15-2026",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1797382800.0,
+      "published_iso": "2026-12-16T01:00:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-start-ty-213938839-html",
+      "title": "Should the Los Angeles Rams Start Ty Simpson With Matthew Stafford Being Injured?",
+      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-start-ty-213938839.html",
+      "source": "Yahoo Sports",
+      "ts": 1797342000.0,
+      "published_iso": "2026-12-15T13:40:00+00:00"
+    },
+    {
       "id": "https-sports-yahoo-com-nfl-articles-5-things-know-los-angeles-120000609-html",
       "title": "5 things to know about the Los Angeles Rams ahead of Week 15 matchup with Dallas Cowboys",
       "link": "https://sports.yahoo.com/nfl/articles/5-things-know-los-angeles-120000609.html",
       "source": "Yahoo Sports",
       "ts": 1797307200.0,
       "published_iso": "2026-12-15T04:00:00+00:00"
+    },
+    {
+      "id": "https-apnews-com-article-rams-49ers-score-26b4449fd1bdd978403bee9005fcf781",
+      "title": "The 49ers clinch the NFC West with a 27-12 victory over the Rams",
+      "link": "https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781",
+      "source": "AP News",
+      "ts": 1797179160.0,
+      "published_iso": "2026-12-13T16:26:00+00:00"
     }
   ]
 }
