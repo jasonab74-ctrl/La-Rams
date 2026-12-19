@@ -1,14 +1,38 @@
 {
-  "updated_iso": "2026-12-19T02:23:21.832861+00:00",
-  "count": 1,
+  "updated_iso": "2026-12-19T08:11:43.374076+00:00",
+  "count": 4,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-list-2-players-213731392-html",
-      "title": "Dallas Cowboys List 2 Players as Questionable on Final Injury Report vs. Rams",
-      "link": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-list-2-players-213731392.html",
+      "id": "https-si-com-nfl-cowboys-onsi-dallas-cowboys-los-angeles-rams-nfl-week-15-betting-odds-preview",
+      "title": "Dallas Cowboys vs Los Angeles Rams, NFL Week 15: Betting Odds, Preview",
+      "link": "https://si.com/nfl/cowboys/onsi/dallas-cowboys-los-angeles-rams-nfl-week-15-betting-odds-preview",
+      "source": "Sports Illustrated",
+      "ts": 1797393600.0,
+      "published_iso": "2026-12-16T04:00:00+00:00"
+    },
+    {
+      "id": "https-therams-com-news-los-angeles-rams-vs-dallas-cowboys-how-to-watch-listen-to-and-live-stream-week-15-2026",
+      "title": "Los Angeles Rams vs. Dallas Cowboys: How to watch, listen to and live stream Week 15",
+      "link": "https://therams.com/news/los-angeles-rams-vs-dallas-cowboys-how-to-watch-listen-to-and-live-stream-week-15-2026",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1797382800.0,
+      "published_iso": "2026-12-16T01:00:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-start-ty-213938839-html",
+      "title": "Should the Los Angeles Rams Start Ty Simpson With Matthew Stafford Being Injured?",
+      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-start-ty-213938839.html",
       "source": "Yahoo Sports",
-      "ts": 1797601020.0,
-      "published_iso": "2026-12-18T13:37:00+00:00"
+      "ts": 1797342000.0,
+      "published_iso": "2026-12-15T13:40:00+00:00"
+    },
+    {
+      "id": "https-nfl-com-news-rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "title": "Rams-49ers on 'Thursday Night Football': What We Learned from Los Angeles' 12-6 win",
+      "link": "https://nfl.com/news/rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "source": "NFL.com",
+      "ts": 1734033840.0,
+      "published_iso": "2024-12-12T20:04:00+00:00"
     }
   ]
 }
