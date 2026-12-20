@@ -1,46 +1,14 @@
 {
-  "updated_iso": "2026-12-19T21:46:14.732779+00:00",
-  "count": 5,
+  "updated_iso": "2026-12-20T00:12:15.865071+00:00",
+  "count": 1,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-elevate-rb-wr-210001341-html",
-      "title": "Dallas Cowboys elevate RB, WR from practice squad ahead of showdown with Los Angeles Rams",
-      "link": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-elevate-rb-wr-210001341.html",
-      "source": "Yahoo Sports",
-      "ts": 1797685200.0,
-      "published_iso": "2026-12-19T13:00:00+00:00"
-    },
-    {
-      "id": "https-ocregister-com-2026-12-19-rams-need-pass-rush-to-rise-up-to-stop-explosive-cowboys-offense",
-      "title": "Rams need pass rush to rise up to stop explosive Cowboys offense",
-      "link": "https://ocregister.com/2026/12/19/rams-need-pass-rush-to-rise-up-to-stop-explosive-cowboys-offense/",
-      "source": "OC Register",
-      "ts": 1797685140.0,
-      "published_iso": "2026-12-19T12:59:00+00:00"
-    },
-    {
-      "id": "https-therams-com-news-top-rams-news-previews-and-predictions-for-rams-against-cowboys-on-sunday-at-sofi-stadium-for-wee",
-      "title": "Top Rams News: Previews and predictions for Rams against Cowboys on Sunday at SoFi Stadium for Week 15",
-      "link": "https://therams.com/news/top-rams-news-previews-and-predictions-for-rams-against-cowboys-on-sunday-at-sofi-stadium-for-week-15-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1797649200.0,
-      "published_iso": "2026-12-19T03:00:00+00:00"
-    },
-    {
-      "id": "https-theramswire-usatoday-com-story-sports-nfl-rams-2026-12-19-rams-cowboys-causes-concern-week-15-93308067007",
-      "title": "Rams' 3 biggest causes for concern vs. Cowboys",
-      "link": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/19/rams-cowboys-causes-concern-week-15/93308067007/",
-      "source": "Rams Wire",
-      "ts": 1797638700.0,
-      "published_iso": "2026-12-19T00:05:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-5-things-know-los-angeles-120000609-html",
-      "title": "5 things to know about the Los Angeles Rams ahead of Week 15 matchup with Dallas Cowboys",
-      "link": "https://sports.yahoo.com/nfl/articles/5-things-know-los-angeles-120000609.html",
-      "source": "Yahoo Sports",
-      "ts": 1797307200.0,
-      "published_iso": "2026-12-15T04:00:00+00:00"
+      "id": "https-nfl-com-news-rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "title": "Rams-49ers on 'Thursday Night Football': What We Learned from Los Angeles' 12-6 win",
+      "link": "https://nfl.com/news/rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "source": "NFL.com",
+      "ts": 1734033840.0,
+      "published_iso": "2024-12-12T20:04:00+00:00"
     }
   ]
 }
