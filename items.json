@@ -1,38 +1,30 @@
 {
-  "updated_iso": "2026-12-21T01:38:14.434865+00:00",
-  "count": 4,
+  "updated_iso": "2026-12-21T07:58:56.963612+00:00",
+  "count": 3,
   "items": [
     {
+      "id": "https-apnews-com-article-rams-cowboys-score-87b9e8ee91d5396c8a68462dc0c1fcb9",
+      "title": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford",
+      "link": "https://apnews.com/article/rams-cowboys-score-87b9e8ee91d5396c8a68462dc0c1fcb9",
+      "source": "AP News",
+      "ts": 1797784260.0,
+      "published_iso": "2026-12-20T16:31:00+00:00"
+    },
+    {
       "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
-      "title": "Cowboys vs. Rams score: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
+      "title": "Cowboys vs. Rams takeaways: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
       "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
       "source": "CBS Sports",
       "ts": 1797784020.0,
       "published_iso": "2026-12-20T16:27:00+00:00"
     },
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-playoff-scenarios-2-game-002358100-html",
-      "title": "Rams Playoff Scenarios: 2-Game Slide Ends Against Dallas and 2 Games Against Seahawks Remain",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-playoff-scenarios-2-game-002358100.html",
+      "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-vs-los-angeles-030242753-html",
+      "title": "Dallas Cowboys vs Los Angeles Rams: Desperation In Los Angeles As Playoff Dreams Hang By A Thread",
+      "link": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-vs-los-angeles-030242753.html",
       "source": "Yahoo Sports",
       "ts": 1797782400.0,
       "published_iso": "2026-12-20T16:00:00+00:00"
-    },
-    {
-      "id": "https-espn-com-nfl-recap-gameid-401873136",
-      "title": "Rams 30-23 Cowboys (Dec 20, 2026) Game Recap",
-      "link": "https://espn.com/nfl/recap?gameId=401873136",
-      "source": "ESPN",
-      "ts": 1797755520.0,
-      "published_iso": "2026-12-20T08:32:00+00:00"
-    },
-    {
-      "id": "https-therams-com-news-game-recap-myles-garrett-s-timely-strip-sacks-blake-corum-s-150-rushing-yards-lift-rams-to-30-23-",
-      "title": "Game Recap: Myles Garrett's timely strip-sacks, Blake Corum's 149 rushing yards lift Rams to 30-23 win over Cowboys",
-      "link": "https://therams.com/news/game-recap-myles-garrett-s-timely-strip-sacks-blake-corum-s-150-rushing-yards-lift-rams-to-30-23-win-over-cowboys",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1797754860.0,
-      "published_iso": "2026-12-20T08:21:00+00:00"
     }
   ]
 }
