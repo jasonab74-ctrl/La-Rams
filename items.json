@@ -1,22 +1,38 @@
 {
-  "updated_iso": "2026-12-20T22:55:12.437219+00:00",
-  "count": 2,
+  "updated_iso": "2026-12-21T01:38:14.434865+00:00",
+  "count": 4,
   "items": [
     {
-      "id": "https-therams-com-video-rams-cowboys-pregame-show-sofi-stadium-players-to-watch-game-predictions-week-15",
-      "title": "Rams-Cowboys Pregame Show from SoFi Stadium | Players to watch, game predictions & more",
-      "link": "https://therams.com/video/rams-cowboys-pregame-show-sofi-stadium-players-to-watch-game-predictions-week-15",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1797773100.0,
-      "published_iso": "2026-12-20T13:25:00+00:00"
-    },
-    {
       "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
-      "title": "Cowboys vs. Rams live updates: Los Angeles needs win to remain in playoff hunt",
+      "title": "Cowboys vs. Rams score: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
       "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
       "source": "CBS Sports",
-      "ts": 1797767100.0,
-      "published_iso": "2026-12-20T11:45:00+00:00"
+      "ts": 1797784020.0,
+      "published_iso": "2026-12-20T16:27:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-rams-playoff-scenarios-2-game-002358100-html",
+      "title": "Rams Playoff Scenarios: 2-Game Slide Ends Against Dallas and 2 Games Against Seahawks Remain",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-playoff-scenarios-2-game-002358100.html",
+      "source": "Yahoo Sports",
+      "ts": 1797782400.0,
+      "published_iso": "2026-12-20T16:00:00+00:00"
+    },
+    {
+      "id": "https-espn-com-nfl-recap-gameid-401873136",
+      "title": "Rams 30-23 Cowboys (Dec 20, 2026) Game Recap",
+      "link": "https://espn.com/nfl/recap?gameId=401873136",
+      "source": "ESPN",
+      "ts": 1797755520.0,
+      "published_iso": "2026-12-20T08:32:00+00:00"
+    },
+    {
+      "id": "https-therams-com-news-game-recap-myles-garrett-s-timely-strip-sacks-blake-corum-s-150-rushing-yards-lift-rams-to-30-23-",
+      "title": "Game Recap: Myles Garrett's timely strip-sacks, Blake Corum's 149 rushing yards lift Rams to 30-23 win over Cowboys",
+      "link": "https://therams.com/news/game-recap-myles-garrett-s-timely-strip-sacks-blake-corum-s-150-rushing-yards-lift-rams-to-30-23-win-over-cowboys",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1797754860.0,
+      "published_iso": "2026-12-20T08:21:00+00:00"
     }
   ]
 }
