@@ -1,7 +1,31 @@
 {
-  "updated_iso": "2026-12-21T07:58:56.963612+00:00",
-  "count": 3,
+  "updated_iso": "2026-12-21T17:32:42.428581+00:00",
+  "count": 5,
   "items": [
+    {
+      "id": "https-apnews-com-article-rams-davante-adams-befdd69e0132cf599d72a68ed16aeb54",
+      "title": "WR Davante Adams returning to practice with Rams this week, hoping to play on Christmas",
+      "link": "https://apnews.com/article/rams-davante-adams-befdd69e0132cf599d72a68ed16aeb54",
+      "source": "AP News",
+      "ts": 1797844980.0,
+      "published_iso": "2026-12-21T09:23:00+00:00"
+    },
+    {
+      "id": "https-espn-com-nfl-story-id-50849417-rams-wr-davante-adams-return-practice-week",
+      "title": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+      "link": "https://espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+      "source": "ESPN",
+      "ts": 1797844860.0,
+      "published_iso": "2026-12-21T09:21:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-rams-finally-exciting-davante-adams-164609017-html",
+      "title": "Rams finally make exciting Davante Adams roster move with 'hope' for Week 16 return",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-finally-exciting-davante-adams-164609017.html",
+      "source": "Yahoo Sports",
+      "ts": 1797842760.0,
+      "published_iso": "2026-12-21T08:46:00+00:00"
+    },
     {
       "id": "https-apnews-com-article-rams-cowboys-score-87b9e8ee91d5396c8a68462dc0c1fcb9",
       "title": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford",
@@ -17,14 +41,6 @@
       "source": "CBS Sports",
       "ts": 1797784020.0,
       "published_iso": "2026-12-20T16:27:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-vs-los-angeles-030242753-html",
-      "title": "Dallas Cowboys vs Los Angeles Rams: Desperation In Los Angeles As Playoff Dreams Hang By A Thread",
-      "link": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-vs-los-angeles-030242753.html",
-      "source": "Yahoo Sports",
-      "ts": 1797782400.0,
-      "published_iso": "2026-12-20T16:00:00+00:00"
     }
   ]
 }
