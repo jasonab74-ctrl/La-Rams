@@ -1,7 +1,15 @@
 {
-  "updated_iso": "2026-12-22T19:29:24.189490+00:00",
-  "count": 5,
+  "updated_iso": "2026-12-22T23:54:48.288703+00:00",
+  "count": 4,
   "items": [
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-4-truths-1-lie-seattle-201120802-html",
+      "title": "4 Truths and 1 Lie About the Seattle Seahawks Heading into Week 16 Against Los Angeles Rams",
+      "link": "https://sports.yahoo.com/nfl/articles/4-truths-1-lie-seattle-201120802.html",
+      "source": "Yahoo Sports",
+      "ts": 1797941460.0,
+      "published_iso": "2026-12-22T12:11:00+00:00"
+    },
     {
       "id": "https-si-com-nfl-rams-onsi-rams-playoff-picture-wild-card-scenarios",
       "title": "Rams Playoff Scenarios: Breaking Down Every Path to the Postseason",
@@ -9,14 +17,6 @@
       "source": "Sports Illustrated",
       "ts": 1797935040.0,
       "published_iso": "2026-12-22T10:24:00+00:00"
-    },
-    {
-      "id": "https-theramswire-usatoday-com-story-sports-nfl-rams-2026-12-22-rams-davante-adams-matthew-caldwell-rehab-injury-9334927",
-      "title": "Davante Adams has been rehabbing, throwing with Rams undrafted rookie QB",
-      "link": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/22/rams-davante-adams-matthew-caldwell-rehab-injury/93349279007/",
-      "source": "Rams Wire",
-      "ts": 1797934920.0,
-      "published_iso": "2026-12-22T10:22:00+00:00"
     },
     {
       "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-vs-los-angeles-030242753-html",
@@ -33,14 +33,6 @@
       "source": "AP News",
       "ts": 1797784260.0,
       "published_iso": "2026-12-20T16:31:00+00:00"
-    },
-    {
-      "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
-      "title": "Cowboys vs. Rams takeaways: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
-      "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
-      "source": "CBS Sports",
-      "ts": 1797784020.0,
-      "published_iso": "2026-12-20T16:27:00+00:00"
     }
   ]
 }
