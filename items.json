@@ -1,23 +1,7 @@
 {
-  "updated_iso": "2026-12-23T03:46:12.530348+00:00",
-  "count": 5,
+  "updated_iso": "2026-12-23T10:59:46.240878+00:00",
+  "count": 4,
   "items": [
-    {
-      "id": "https-apnews-com-article-rams-davante-adams-nfl-5a8a23d92ff0cd5bbce8070d4fac926d",
-      "title": "Rams ready to welcome Davante Adams back for must-win games, just like they hoped for",
-      "link": "https://apnews.com/article/rams-davante-adams-nfl-5a8a23d92ff0cd5bbce8070d4fac926d",
-      "source": "AP News",
-      "ts": 1797963240.0,
-      "published_iso": "2026-12-22T18:14:00+00:00"
-    },
-    {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-matthew-stafford-shoots-down-023600738-html",
-      "title": "Rams' Matthew Stafford Shoots Down Revenge Talk Ahead of Seahawks Game",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-matthew-stafford-shoots-down-023600738.html",
-      "source": "Yahoo Sports",
-      "ts": 1797955260.0,
-      "published_iso": "2026-12-22T16:01:00+00:00"
-    },
     {
       "id": "https-therams-com-news-los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in",
       "title": "Los Angeles Rams at Seattle Seahawks: How to watch, listen to and live stream on Christmas night in Week 16",
@@ -25,6 +9,14 @@
       "source": "Los Angeles Rams (Official)",
       "ts": 1797930060.0,
       "published_iso": "2026-12-22T09:01:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-vs-los-angeles-030242753-html",
+      "title": "Dallas Cowboys vs Los Angeles Rams: Desperation In Los Angeles As Playoff Dreams Hang By A Thread",
+      "link": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-vs-los-angeles-030242753.html",
+      "source": "Yahoo Sports",
+      "ts": 1797793320.0,
+      "published_iso": "2026-12-20T19:02:00+00:00"
     },
     {
       "id": "https-apnews-com-article-rams-cowboys-score-87b9e8ee91d5396c8a68462dc0c1fcb9",
