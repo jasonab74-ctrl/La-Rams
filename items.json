@@ -1,7 +1,15 @@
 {
-  "updated_iso": "2026-12-23T17:44:07.991993+00:00",
-  "count": 5,
+  "updated_iso": "2026-12-23T22:20:05.491009+00:00",
+  "count": 4,
   "items": [
+    {
+      "id": "https-ocregister-com-2026-12-23-rams-waiting-to-see-if-wr-davante-adams-will-be-ready-vs-seahawks",
+      "title": "Rams waiting to see if WR Davante Adams will be ready vs. Seahawks",
+      "link": "https://ocregister.com/2026/12/23/rams-waiting-to-see-if-wr-davante-adams-will-be-ready-vs-seahawks/",
+      "source": "OC Register",
+      "ts": 1798034040.0,
+      "published_iso": "2026-12-23T13:54:00+00:00"
+    },
     {
       "id": "https-si-com-betting-rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
       "title": "Rams vs. Seahawks Odds Move Toward Los Angeles Ahead of Christmas Showdown in NFL Week 16",
@@ -9,22 +17,6 @@
       "source": "Sports Illustrated",
       "ts": 1798007700.0,
       "published_iso": "2026-12-23T06:35:00+00:00"
-    },
-    {
-      "id": "https-si-com-onsi-athlete-lifestyle-matthew-kelly-stafford-adjust-holiday-plans-accommodate-rams-seahawks-christmas-day-",
-      "title": "Matthew and Kelly Stafford Adjust Holiday Plans To Accommodate Rams-Seahawks Christmas Day Game",
-      "link": "https://si.com/onsi/athlete-lifestyle/matthew-kelly-stafford-adjust-holiday-plans-accommodate-rams-seahawks-christmas-day-game",
-      "source": "Sports Illustrated",
-      "ts": 1797998400.0,
-      "published_iso": "2026-12-23T04:00:00+00:00"
-    },
-    {
-      "id": "https-therams-com-news-los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in",
-      "title": "Los Angeles Rams at Seattle Seahawks: How to watch, listen to and live stream on Christmas night in Week 16",
-      "link": "https://therams.com/news/los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in-week-16-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1797930060.0,
-      "published_iso": "2026-12-22T09:01:00+00:00"
     },
     {
       "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-vs-los-angeles-030242753-html",
