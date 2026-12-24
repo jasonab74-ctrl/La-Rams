@@ -1,14 +1,14 @@
 {
-  "updated_iso": "2026-12-24T09:33:15.515148+00:00",
-  "count": 4,
+  "updated_iso": "2026-12-24T16:53:33.057489+00:00",
+  "count": 3,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-los-angeles-rams-davante-adams-021334558-html",
-      "title": "Los Angeles Rams Make Davante Adams Injury Decision Ahead of Seattle Seahawks Matchup",
-      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-rams-davante-adams-021334558.html",
-      "source": "Yahoo Sports",
-      "ts": 1798041600.0,
-      "published_iso": "2026-12-23T16:00:00+00:00"
+      "id": "https-nfl-com-videos-espn-s-brady-henderson-on-rams-seahawks-christmas-matchup-gmfb",
+      "title": "ESPN's Brady Henderson on Rams-Seahawks Christmas matchup | 'GMFB'",
+      "link": "https://nfl.com/videos/espn-s-brady-henderson-on-rams-seahawks-christmas-matchup-gmfb",
+      "source": "NFL.com",
+      "ts": 1798097880.0,
+      "published_iso": "2026-12-24T07:38:00+00:00"
     },
     {
       "id": "https-si-com-betting-rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
@@ -25,14 +25,6 @@
       "source": "Los Angeles Rams (Official)",
       "ts": 1797930060.0,
       "published_iso": "2026-12-22T09:01:00+00:00"
-    },
-    {
-      "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
-      "title": "Cowboys vs. Rams takeaways: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
-      "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
-      "source": "CBS Sports",
-      "ts": 1797784020.0,
-      "published_iso": "2026-12-20T16:27:00+00:00"
     }
   ]
 }
