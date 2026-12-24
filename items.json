@@ -1,14 +1,22 @@
 {
-  "updated_iso": "2026-12-23T22:20:05.491009+00:00",
-  "count": 4,
+  "updated_iso": "2026-12-24T02:48:39.110010+00:00",
+  "count": 5,
   "items": [
     {
-      "id": "https-ocregister-com-2026-12-23-rams-waiting-to-see-if-wr-davante-adams-will-be-ready-vs-seahawks",
-      "title": "Rams waiting to see if WR Davante Adams will be ready vs. Seahawks",
-      "link": "https://ocregister.com/2026/12/23/rams-waiting-to-see-if-wr-davante-adams-will-be-ready-vs-seahawks/",
-      "source": "OC Register",
-      "ts": 1798034040.0,
-      "published_iso": "2026-12-23T13:54:00+00:00"
+      "id": "https-therams-com-video-rams-vs-seahawks-game-trailer-week-16-lumen-field",
+      "title": "Rams vs. Seahawks: Wreck the halls | Game Trailer",
+      "link": "https://therams.com/video/rams-vs-seahawks-game-trailer-week-16-lumen-field",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1798046100.0,
+      "published_iso": "2026-12-23T17:15:00+00:00"
+    },
+    {
+      "id": "https-apnews-com-article-davante-adams-la-rams-86a216fa8000b6e641e3844ea4662edf",
+      "title": "Rams WR Davante Adams ruled out for Seahawks showdown. He’ll miss his 9th straight game",
+      "link": "https://apnews.com/article/davante-adams-la-rams-86a216fa8000b6e641e3844ea4662edf",
+      "source": "AP News",
+      "ts": 1798042140.0,
+      "published_iso": "2026-12-23T16:09:00+00:00"
     },
     {
       "id": "https-si-com-betting-rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
@@ -19,12 +27,12 @@
       "published_iso": "2026-12-23T06:35:00+00:00"
     },
     {
-      "id": "https-sports-yahoo-com-nfl-articles-dallas-cowboys-vs-los-angeles-030242753-html",
-      "title": "Dallas Cowboys vs Los Angeles Rams: Desperation In Los Angeles As Playoff Dreams Hang By A Thread",
-      "link": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-vs-los-angeles-030242753.html",
-      "source": "Yahoo Sports",
-      "ts": 1797793320.0,
-      "published_iso": "2026-12-20T19:02:00+00:00"
+      "id": "https-therams-com-news-los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in",
+      "title": "Los Angeles Rams at Seattle Seahawks: How to watch, listen to and live stream on Christmas night in Week 16",
+      "link": "https://therams.com/news/los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in-week-16-2026",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1797930060.0,
+      "published_iso": "2026-12-22T09:01:00+00:00"
     },
     {
       "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
