@@ -1,5 +1,14 @@
 {
-  "updated_iso": "2026-12-26T18:29:45.132734+00:00",
-  "count": 0,
-  "items": []
+  "updated_iso": "2026-12-26T22:15:06.614165+00:00",
+  "count": 1,
+  "items": [
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-rams-playoff-scenarios-los-angeles-042612232-html",
+      "title": "Rams Playoff Scenarios: Can Los Angeles Still Make the Playoffs After Christmas Day Loss to Seahawks?",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-playoff-scenarios-los-angeles-042612232.html",
+      "source": "Yahoo Sports",
+      "ts": 1798230300.0,
+      "published_iso": "2026-12-25T20:25:00+00:00"
+    }
+  ]
 }
