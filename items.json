@@ -1,14 +1,22 @@
 {
-  "updated_iso": "2026-12-25T20:57:44.641676+00:00",
-  "count": 1,
+  "updated_iso": "2026-12-26T00:47:01.814080+00:00",
+  "count": 2,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-seahawks-confidence-meter-rb-joe-153001876-html",
-      "title": "Seahawks Confidence Meter: Will RB Joe Mixon Play vs. Rams?",
-      "link": "https://sports.yahoo.com/nfl/articles/seahawks-confidence-meter-rb-joe-153001876.html",
-      "source": "Yahoo Sports",
-      "ts": 1798183800.0,
-      "published_iso": "2026-12-25T07:30:00+00:00"
+      "id": "https-cbssports-com-betting-news-fanatics-sportsbook-promo-code-cbsfan26-claim-up-to-1000-fancash-rams-seahawks-nfl-chri",
+      "title": "Fanatics Sportsbook promo code CBSFAN26: Claim up to $1,000 FanCash for Rams vs. Seahawks, NFL Christmas Day",
+      "link": "https://cbssports.com/betting/news/fanatics-sportsbook-promo-code-cbsfan26-claim-up-to-1000-fancash-rams-seahawks-nfl-christmas-day/",
+      "source": "CBS Sports",
+      "ts": 1798214520.0,
+      "published_iso": "2026-12-25T16:02:00+00:00"
+    },
+    {
+      "id": "https-cbssports-com-prediction-news-best-kalshi-promo-code-cbssports55-earn-55-bonus-rams-vs-seahawks-nfl-week-16-christ",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Rams vs. Seahawks, NFL Week 16 on Christmas Day",
+      "link": "https://cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-rams-vs-seahawks-nfl-week-16-christmas-day/",
+      "source": "CBS Sports",
+      "ts": 1798212600.0,
+      "published_iso": "2026-12-25T15:30:00+00:00"
     }
   ]
 }
