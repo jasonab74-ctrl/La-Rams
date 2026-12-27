@@ -1,30 +1,22 @@
 {
-  "updated_iso": "2026-12-27T19:15:22.844176+00:00",
-  "count": 3,
+  "updated_iso": "2026-12-27T23:00:33.893842+00:00",
+  "count": 2,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-paying-mismanagement-matthew-stafford-182749588-html",
-      "title": "Rams will be paying for mismanagement of Matthew Stafford for years",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-paying-mismanagement-matthew-stafford-182749588.html",
-      "source": "Yahoo Sports",
-      "ts": 1798367220.0,
-      "published_iso": "2026-12-27T10:27:00+00:00"
+      "id": "https-si-com-betting-rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
+      "title": "Rams vs. Seahawks Odds Move Toward Los Angeles Ahead of Christmas Showdown in NFL Week 16",
+      "link": "https://si.com/betting/rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
+      "source": "Sports Illustrated",
+      "ts": 1798007700.0,
+      "published_iso": "2026-12-23T06:35:00+00:00"
     },
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-slim-nfl-playoff-chances-142806894-html",
-      "title": "The Rams' Slim NFL Playoff Chances Are Still Alive Sunday",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-slim-nfl-playoff-chances-142806894.html",
-      "source": "Yahoo Sports",
-      "ts": 1798352880.0,
-      "published_iso": "2026-12-27T06:28:00+00:00"
-    },
-    {
-      "id": "https-theramswire-usatoday-com-story-sports-nfl-rams-2026-12-27-rams-pff-grades-sehawks-week-16-loss-best-worst-93382774",
-      "title": "Rams PFF grades: Best and worst performers in loss to Seahawks",
-      "link": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/27/rams-pff-grades-sehawks-week-16-loss-best-worst/93382774007/",
-      "source": "Rams Wire",
-      "ts": 1798329840.0,
-      "published_iso": "2026-12-27T00:04:00+00:00"
+      "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
+      "title": "Cowboys vs. Rams takeaways: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
+      "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
+      "source": "CBS Sports",
+      "ts": 1797784020.0,
+      "published_iso": "2026-12-20T16:27:00+00:00"
     }
   ]
 }
