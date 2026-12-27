@@ -1,7 +1,15 @@
 {
-  "updated_iso": "2026-12-27T07:53:47.987254+00:00",
-  "count": 2,
+  "updated_iso": "2026-12-27T14:54:08.869867+00:00",
+  "count": 3,
   "items": [
+    {
+      "id": "https-bleacherreport-com-articles-25549342-latest-matthew-staffords-retirement-plans-amid-sean-mcvay-buzz-rams-nfl-playo",
+      "title": "Latest on Matthew Stafford's Retirement Plans amid Sean McVay Buzz & Rams' NFL Playoff Race",
+      "link": "https://bleacherreport.com/articles/25549342-latest-matthew-staffords-retirement-plans-amid-sean-mcvay-buzz-rams-nfl-playoff-race",
+      "source": "Bleacher Report",
+      "ts": 1798352340.0,
+      "published_iso": "2026-12-27T06:19:00+00:00"
+    },
     {
       "id": "https-sports-yahoo-com-nfl-articles-rams-playoff-scenarios-los-angeles-042612232-html",
       "title": "Rams Playoff Scenarios: Can Los Angeles Still Make the Playoffs After Christmas Day Loss to Seahawks?",
@@ -11,12 +19,12 @@
       "published_iso": "2026-12-25T20:25:00+00:00"
     },
     {
-      "id": "https-therams-com-news-los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in",
-      "title": "Los Angeles Rams at Seattle Seahawks: How to watch, listen to and live stream on Christmas night in Week 16",
-      "link": "https://therams.com/news/los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in-week-16-2026",
-      "source": "Los Angeles Rams (Official)",
-      "ts": 1798156800.0,
-      "published_iso": "2026-12-25T00:00:00+00:00"
+      "id": "https-sports-yahoo-com-nfl-articles-watch-los-angeles-rams-vs-211500939-html",
+      "title": "How to watch the Los Angeles Rams vs. Seattle Seahawks Play on Christmas Day",
+      "link": "https://sports.yahoo.com/nfl/articles/watch-los-angeles-rams-vs-211500939.html",
+      "source": "Yahoo Sports",
+      "ts": 1798204500.0,
+      "published_iso": "2026-12-25T13:15:00+00:00"
     }
   ]
 }
