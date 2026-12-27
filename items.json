@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-26T22:15:06.614165+00:00",
-  "count": 1,
+  "updated_iso": "2026-12-27T01:43:35.047236+00:00",
+  "count": 3,
   "items": [
     {
       "id": "https-sports-yahoo-com-nfl-articles-rams-playoff-scenarios-los-angeles-042612232-html",
@@ -9,6 +9,22 @@
       "source": "Yahoo Sports",
       "ts": 1798230300.0,
       "published_iso": "2026-12-25T20:25:00+00:00"
+    },
+    {
+      "id": "https-therams-com-news-los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in",
+      "title": "Los Angeles Rams at Seattle Seahawks: How to watch, listen to and live stream on Christmas night in Week 16",
+      "link": "https://therams.com/news/los-angeles-rams-at-seattle-seahawks-how-to-watch-listen-to-and-live-stream-on-christmas-night-in-week-16-2026",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1798156800.0,
+      "published_iso": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "id": "https-si-com-betting-rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
+      "title": "Rams vs. Seahawks Odds Move Toward Los Angeles Ahead of Christmas Showdown in NFL Week 16",
+      "link": "https://si.com/betting/rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
+      "source": "Sports Illustrated",
+      "ts": 1798007700.0,
+      "published_iso": "2026-12-23T06:35:00+00:00"
     }
   ]
 }
