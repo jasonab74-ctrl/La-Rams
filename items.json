@@ -1,14 +1,38 @@
 {
-  "updated_iso": "2026-12-29T03:47:46.664448+00:00",
-  "count": 1,
+  "updated_iso": "2026-12-29T11:46:38.497255+00:00",
+  "count": 4,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-buccaneers-catch-huge-big-break-220003930-html",
-      "title": "Buccaneers Catch Huge Big Break Ahead of Rams Matchup",
-      "link": "https://sports.yahoo.com/nfl/articles/buccaneers-catch-huge-big-break-220003930.html",
+      "id": "https-si-com-betting-rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+      "title": "Rams vs. Buccaneers Prediction, Odds, Spread, Injuries, Trends for NFL Week 17",
+      "link": "https://si.com/betting/rams-vs-buccaneers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026",
+      "source": "Sports Illustrated",
+      "ts": 1798515000.0,
+      "published_iso": "2026-12-29T03:30:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-rams-playoff-scenarios-los-angeles-042612232-html",
+      "title": "Rams Playoff Scenarios: Can Los Angeles Still Make the Playoffs After Christmas Day Loss to Seahawks?",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-playoff-scenarios-los-angeles-042612232.html",
       "source": "Yahoo Sports",
-      "ts": 1798466400.0,
-      "published_iso": "2026-12-28T14:00:00+00:00"
+      "ts": 1798230300.0,
+      "published_iso": "2026-12-25T20:25:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-rams-offensive-struggles-against-seahawks-032522467-html",
+      "title": "Rams’ offensive struggles against Seahawks may have cost Los Angeles a playoff spot",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-offensive-struggles-against-seahawks-032522467.html",
+      "source": "Yahoo Sports",
+      "ts": 1798226640.0,
+      "published_iso": "2026-12-25T19:24:00+00:00"
+    },
+    {
+      "id": "https-si-com-betting-rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
+      "title": "Rams vs. Seahawks Odds Move Toward Los Angeles Ahead of Christmas Showdown in NFL Week 16",
+      "link": "https://si.com/betting/rams-vs-seahawks-odds-move-toward-los-angeles-ahead-of-christmas-showdown-in-nfl-week-16-2026",
+      "source": "Sports Illustrated",
+      "ts": 1798007700.0,
+      "published_iso": "2026-12-23T06:35:00+00:00"
     }
   ]
 }
