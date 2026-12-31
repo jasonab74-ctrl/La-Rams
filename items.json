@@ -1,22 +1,46 @@
 {
-  "updated_iso": "2026-12-31T01:49:24.561844+00:00",
-  "count": 2,
+  "updated_iso": "2026-12-31T08:41:26.313946+00:00",
+  "count": 5,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-stetson-bennett-suspended-two-012400567-html",
-      "title": "Rams’ Stetson Bennett suspended two games, Ty Simpson to back up Matthew Stafford",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-stetson-bennett-suspended-two-012400567.html",
+      "id": "https-sports-yahoo-com-nfl-articles-rams-myles-garrett-trent-mcduffie-042014545-html",
+      "title": "Rams' Myles Garrett, Trent McDuffie, Nate Landman Named to Pro Bowl",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-myles-garrett-trent-mcduffie-042014545.html",
       "source": "Yahoo Sports",
       "ts": 1798646400.0,
       "published_iso": "2026-12-30T16:00:00+00:00"
     },
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-hc-sean-mcvay-reveals-005118656-html",
-      "title": "Rams HC Sean McVay reveals ‘honest mistake’ behind Stetson Bennett suspension",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-hc-sean-mcvay-reveals-005118656.html",
-      "source": "Yahoo Sports",
-      "ts": 1798646400.0,
-      "published_iso": "2026-12-30T16:00:00+00:00"
+      "id": "https-therams-com-news-los-angeles-rams-at-tampa-bay-buccaneers-how-to-watch-listen-to-and-live-stream-in-week-17-2026",
+      "title": "Los Angeles Rams at Tampa Bay Buccaneers: How to watch, listen to and live stream in Week 17",
+      "link": "https://therams.com/news/los-angeles-rams-at-tampa-bay-buccaneers-how-to-watch-listen-to-and-live-stream-in-week-17-2026",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1798592340.0,
+      "published_iso": "2026-12-30T00:59:00+00:00"
+    },
+    {
+      "id": "https-si-com-nfl-rams-onsi-rams-playoff-picture-why-seahawks-win-crucial-week-17",
+      "title": "Rams Playoff Picture: Why Los Angeles Needs the Seahawks to Win in Week 17",
+      "link": "https://si.com/nfl/rams/onsi/rams-playoff-picture-why-seahawks-win-crucial-week-17",
+      "source": "Sports Illustrated",
+      "ts": 1798534680.0,
+      "published_iso": "2026-12-29T08:58:00+00:00"
+    },
+    {
+      "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
+      "title": "Cowboys vs. Rams takeaways: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
+      "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
+      "source": "CBS Sports",
+      "ts": 1797784020.0,
+      "published_iso": "2026-12-20T16:27:00+00:00"
+    },
+    {
+      "id": "https-nfl-com-news-rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "title": "Rams-49ers on 'Thursday Night Football': What We Learned from Los Angeles' 12-6 win",
+      "link": "https://nfl.com/news/rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "source": "NFL.com",
+      "ts": 1734033840.0,
+      "published_iso": "2024-12-12T20:04:00+00:00"
     }
   ]
 }
