@@ -1,14 +1,14 @@
 {
-  "updated_iso": "2026-12-31T08:41:26.313946+00:00",
-  "count": 5,
+  "updated_iso": "2026-12-31T16:50:11.745772+00:00",
+  "count": 3,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-rams-myles-garrett-trent-mcduffie-042014545-html",
-      "title": "Rams' Myles Garrett, Trent McDuffie, Nate Landman Named to Pro Bowl",
-      "link": "https://sports.yahoo.com/nfl/articles/rams-myles-garrett-trent-mcduffie-042014545.html",
-      "source": "Yahoo Sports",
-      "ts": 1798646400.0,
-      "published_iso": "2026-12-30T16:00:00+00:00"
+      "id": "https-theramswire-usatoday-com-story-sports-nfl-rams-2026-12-31-rams-buccaneers-matchups-week-17-preview-93436411007",
+      "title": "5 key matchups that will decide Rams vs. Buccaneers on Sunday",
+      "link": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/31/rams-buccaneers-matchups-week-17-preview/93436411007/",
+      "source": "Rams Wire",
+      "ts": 1798675500.0,
+      "published_iso": "2026-12-31T00:05:00+00:00"
     },
     {
       "id": "https-therams-com-news-los-angeles-rams-at-tampa-bay-buccaneers-how-to-watch-listen-to-and-live-stream-in-week-17-2026",
@@ -19,28 +19,12 @@
       "published_iso": "2026-12-30T00:59:00+00:00"
     },
     {
-      "id": "https-si-com-nfl-rams-onsi-rams-playoff-picture-why-seahawks-win-crucial-week-17",
-      "title": "Rams Playoff Picture: Why Los Angeles Needs the Seahawks to Win in Week 17",
-      "link": "https://si.com/nfl/rams/onsi/rams-playoff-picture-why-seahawks-win-crucial-week-17",
-      "source": "Sports Illustrated",
-      "ts": 1798534680.0,
-      "published_iso": "2026-12-29T08:58:00+00:00"
-    },
-    {
       "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
       "title": "Cowboys vs. Rams takeaways: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
       "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
       "source": "CBS Sports",
       "ts": 1797784020.0,
       "published_iso": "2026-12-20T16:27:00+00:00"
-    },
-    {
-      "id": "https-nfl-com-news-rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
-      "title": "Rams-49ers on 'Thursday Night Football': What We Learned from Los Angeles' 12-6 win",
-      "link": "https://nfl.com/news/rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
-      "source": "NFL.com",
-      "ts": 1734033840.0,
-      "published_iso": "2024-12-12T20:04:00+00:00"
     }
   ]
 }
