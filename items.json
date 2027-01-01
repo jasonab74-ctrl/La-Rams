@@ -1,14 +1,14 @@
 {
-  "updated_iso": "2027-01-01T10:28:24.045188+00:00",
-  "count": 4,
+  "updated_iso": "2027-01-01T18:23:22.026458+00:00",
+  "count": 3,
   "items": [
     {
-      "id": "https-sports-yahoo-com-nfl-articles-buccaneers-could-catch-another-huge-071824661-html",
-      "title": "Buccaneers Could Catch Another Huge Break Against Rams",
-      "link": "https://sports.yahoo.com/nfl/articles/buccaneers-could-catch-another-huge-071824661.html",
-      "source": "Yahoo Sports",
-      "ts": 1798759080.0,
-      "published_iso": "2026-12-31T23:18:00+00:00"
+      "id": "https-si-com-nfl-buccaneers-onsi-bucs-lose-key-starter-in-last-minute-blow-before-rams-game-2027",
+      "title": "Bucs Lose Key Starter in Last-Minute Blow Before Rams Game",
+      "link": "https://si.com/nfl/buccaneers/onsi/bucs-lose-key-starter-in-last-minute-blow-before-rams-game-2027",
+      "source": "Sports Illustrated",
+      "ts": 1798797960.0,
+      "published_iso": "2027-01-01T10:06:00+00:00"
     },
     {
       "id": "https-therams-com-news-los-angeles-rams-at-tampa-bay-buccaneers-how-to-watch-listen-to-and-live-stream-in-week-17-2026",
@@ -25,14 +25,6 @@
       "source": "CBS Sports",
       "ts": 1797784020.0,
       "published_iso": "2026-12-20T16:27:00+00:00"
-    },
-    {
-      "id": "https-nfl-com-news-rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
-      "title": "Rams-49ers on 'Thursday Night Football': What We Learned from Los Angeles' 12-6 win",
-      "link": "https://nfl.com/news/rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
-      "source": "NFL.com",
-      "ts": 1734033840.0,
-      "published_iso": "2024-12-12T20:04:00+00:00"
     }
   ]
 }
