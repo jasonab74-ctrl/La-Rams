@@ -1,14 +1,30 @@
 {
-  "updated_iso": "2026-12-31T22:21:10.417443+00:00",
-  "count": 3,
+  "updated_iso": "2027-01-01T02:56:29.540776+00:00",
+  "count": 5,
   "items": [
     {
-      "id": "https-cbssports-com-nfl-news-rams-battle-buccaneers-with-slim-playoff-hopes-on-the-line",
-      "title": "Rams battle Buccaneers with slim playoff hopes on the line",
-      "link": "https://cbssports.com/nfl/news/rams-battle-buccaneers-with-slim-playoff-hopes-on-the-line/",
-      "source": "CBS Sports",
-      "ts": 1798722120.0,
-      "published_iso": "2026-12-31T13:02:00+00:00"
+      "id": "https-nfl-com-videos-rams-playoffs-hopes-are-still-alive-the-nfl-report",
+      "title": "Rams' playoffs hopes are still alive | 'The NFL Report'",
+      "link": "https://nfl.com/videos/rams-playoffs-hopes-are-still-alive-the-nfl-report",
+      "source": "NFL.com",
+      "ts": 1798735380.0,
+      "published_iso": "2026-12-31T16:43:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-nfl-elimination-scenarios-week-17-233059843-html",
+      "title": "NFL Elimination Scenarios for Week 17: Rams, Packers, Browns, Commanders Can Be Knocked Out of the Playoffs",
+      "link": "https://sports.yahoo.com/nfl/articles/nfl-elimination-scenarios-week-17-233059843.html",
+      "source": "Yahoo Sports",
+      "ts": 1798731000.0,
+      "published_iso": "2026-12-31T15:30:00+00:00"
+    },
+    {
+      "id": "https-sports-yahoo-com-nfl-articles-rams-may-better-equipped-withstand-222104522-html",
+      "title": "The Rams may be better equipped to withstand Sean McVay, Matthew Stafford departures than fans think",
+      "link": "https://sports.yahoo.com/nfl/articles/rams-may-better-equipped-withstand-222104522.html",
+      "source": "Yahoo Sports",
+      "ts": 1798726860.0,
+      "published_iso": "2026-12-31T14:21:00+00:00"
     },
     {
       "id": "https-therams-com-news-los-angeles-rams-at-tampa-bay-buccaneers-how-to-watch-listen-to-and-live-stream-in-week-17-2026",
