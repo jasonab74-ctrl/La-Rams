@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2027-01-01T23:54:19.439146+00:00",
-  "count": 2,
+  "updated_iso": "2027-01-02T03:49:33.314016+00:00",
+  "count": 1,
   "items": [
     {
       "id": "https-sports-yahoo-com-general-videos-los-angeles-rams-team-needs-221656795-html",
@@ -9,14 +9,6 @@
       "source": "Yahoo Sports",
       "ts": 1798812960.0,
       "published_iso": "2027-01-01T14:16:00+00:00"
-    },
-    {
-      "id": "https-cbssports-com-nfl-news-rams-cling-to-slim-playoff-hopes-in-must-win-vs-buccaneers",
-      "title": "Rams cling to slim playoff hopes in must-win vs. Buccaneers",
-      "link": "https://cbssports.com/nfl/news/rams-cling-to-slim-playoff-hopes-in-must-win-vs-buccaneers/",
-      "source": "CBS Sports",
-      "ts": 1798808820.0,
-      "published_iso": "2027-01-01T13:07:00+00:00"
     }
   ]
 }
