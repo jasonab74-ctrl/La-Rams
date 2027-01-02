@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2027-01-02T03:49:33.314016+00:00",
-  "count": 1,
+  "updated_iso": "2027-01-02T10:55:59.306191+00:00",
+  "count": 4,
   "items": [
     {
       "id": "https-sports-yahoo-com-general-videos-los-angeles-rams-team-needs-221656795-html",
@@ -9,6 +9,30 @@
       "source": "Yahoo Sports",
       "ts": 1798812960.0,
       "published_iso": "2027-01-01T14:16:00+00:00"
+    },
+    {
+      "id": "https-therams-com-news-los-angeles-rams-at-tampa-bay-buccaneers-how-to-watch-listen-to-and-live-stream-in-week-17-2026",
+      "title": "Los Angeles Rams at Tampa Bay Buccaneers: How to watch, listen to and live stream in Week 17",
+      "link": "https://therams.com/news/los-angeles-rams-at-tampa-bay-buccaneers-how-to-watch-listen-to-and-live-stream-in-week-17-2026",
+      "source": "Los Angeles Rams (Official)",
+      "ts": 1798592340.0,
+      "published_iso": "2026-12-30T00:59:00+00:00"
+    },
+    {
+      "id": "https-cbssports-com-nfl-news-cowboys-vs-rams-live-updates-score-highlights-live",
+      "title": "Cowboys vs. Rams takeaways: Los Angeles rides furious third-quarter frenzy to eliminate Dallas from playoffs",
+      "link": "https://cbssports.com/nfl/news/cowboys-vs-rams-live-updates-score-highlights/live/",
+      "source": "CBS Sports",
+      "ts": 1797784020.0,
+      "published_iso": "2026-12-20T16:27:00+00:00"
+    },
+    {
+      "id": "https-nfl-com-news-rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "title": "Rams-49ers on 'Thursday Night Football': What We Learned from Los Angeles' 12-6 win",
+      "link": "https://nfl.com/news/rams-49ers-on-thursday-night-football-what-we-learned-from-los-angeles-12-6-win",
+      "source": "NFL.com",
+      "ts": 1734033840.0,
+      "published_iso": "2024-12-12T20:04:00+00:00"
     }
   ]
 }
